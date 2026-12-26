@@ -183,7 +183,7 @@ function MetricChart({
           <Tooltip
             contentStyle={{ background: "#0a0a0b", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 8, fontSize: 12 }}
             labelFormatter={(t) => fmtTime(t as number)}
-            formatter={(v: number) => [`${fmt(v)} ${unit}`, title]}
+            formatter={(v) => [`${fmt(Number(v))} ${unit}`, title]}
           />
           {request != null && (
             <ReferenceLine y={request} stroke="#f59e0b" strokeDasharray="3 3" strokeOpacity={0.7}

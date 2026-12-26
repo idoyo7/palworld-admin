@@ -35,6 +35,8 @@ spec:
               value: {{ .Values.palworldNamespace | quote }}
             - name: PALWORLD_DEPLOY
               value: {{ .Values.palworldDeploy | quote }}
+            - name: PALWORLD_CONFIGMAP
+              value: {{ .Values.palworldConfigMap | quote }}
             {{- if .Values.metrics.prometheusUrl }}
             - name: METRICS_PROMETHEUS_URL
               value: {{ .Values.metrics.prometheusUrl | quote }}
